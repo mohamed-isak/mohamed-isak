@@ -9,7 +9,6 @@
 I take products from idea to production: web, mobile, backend and the AI layer that ties them together.
 
 - 💼 Full Stack Developer at **Expleo**
-- 🚀 Building **[WebAppStudio](https://webappstudio.io)**: turns websites and e-commerce stores into native Android and iOS apps
 - 🤖 Working on **AI agents** that diagnose failed builds, fix them and handle store publishing
 - 💬 Ask me about **React, Next.js, React Native, Node.js and shipping micro-SaaS**
 
